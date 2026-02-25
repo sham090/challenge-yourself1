@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<title>إعداد الاختبار</title>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap"; rel="stylesheet">
+<style>
+body { background-color: #fdf8f1; font-family: 'Tajawal', sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; }
+.container { background: white; padding: 40px; border-radius: 25px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); width: 500px; }
+h2 { color: #1a3044; text-align: center; margin-bottom: 30px; }
+.field { margin-bottom: 20px; text-align: right; }
+label { display: block; font-weight: bold; margin-bottom: 8px; color: #555; }
+input, select { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 12px; font-family: 'Tajawal'; }
+.start-btn { width: 100%; padding: 15px; background: #1a3044; color: #c5a880; border: none; border-radius: 12px; font-weight: bold; font-size: 18px; cursor: pointer; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div class="container">
+<h2>إعداد اختبار الذكاء الاصطناعي</h2>
+<div class="field"><label>ارفع ملف المادة (PDF)</label><input type="file"></div>
+<div class="field"><label>مستوى الصعوبة</label><select><option>سهل</option><option>متوسط</option><option>صعب</option></select></div>
+<div class="field"><label>عدد الأسئلة</label><input type="number" placeholder="مثلاً: 10"></div>
+<div class="field"><label>الوقت المحدد (بالدقائق)</label><input type="number" placeholder="مثلاً: 15"></div>
+<button class="start-btn" onclick="window.location.href='quiz.html'">ابدأ التحدي ✨</button>
+</div>
+</body>
+</html>
+ 
